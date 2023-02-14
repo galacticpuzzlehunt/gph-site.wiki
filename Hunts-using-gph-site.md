@@ -8,3 +8,6 @@
 - [Burn After Solving](http://www.burnaftersolving.com/) (2021/10)
 - [Silph Puzzle Hunt](https://silphpuzzlehunt.com/) (2021/12)
 - [Puzzle Rojak](https://www.puzzlerojak.com/) (2021/12)
+- [REDDOThunt](https://2022.reddothunt.sg/) (2022/07)
+- [Exploring the Countrysite](https://ecph.site/) (2022/10)
+- [Grand Hunt Digital](https://grandhuntdigital.com/) (2023/1)
